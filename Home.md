@@ -1,0 +1,1 @@
+#Hi! Because of we're using two repositories you can find the main wiki [right here](https://github.com/WooMinecraft/WooMinecraft/wiki)!
